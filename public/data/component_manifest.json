@@ -1,0 +1,905 @@
+{
+  "components": [
+    {
+      "objectName": "Display_Protective_Glass",
+      "category": "Display",
+      "displayName": "Ceramic Shield 2 Front Glass",
+      "description": "Chemically strengthened front cover glass with anti-reflective coating.",
+      "parentAssembly": "GRP_01_Display_Assembly",
+      "assembledPosition": [
+        0.0,
+        0.0,
+        0.00415
+      ],
+      "explodedPosition": [
+        0.02756,
+        0.0,
+        0.09613
+      ],
+      "animationStage": 5,
+      "cameraFocus": {
+        "position": [
+          0.07256,
+          0.025,
+          0.16113
+        ],
+        "target": [
+          0.02756,
+          0.0,
+          0.09613
+        ]
+      }
+    },
+    {
+      "objectName": "Display_OLED_Panel",
+      "category": "Display",
+      "displayName": "6.3\" LTPO Super Retina XDR OLED",
+      "description": "Adaptive 1-120Hz ProMotion OLED panel with Dynamic Island and 3,000-nit peak brightness.",
+      "parentAssembly": "GRP_01_Display_Assembly",
+      "assembledPosition": [
+        0.0,
+        0.0,
+        0.00372
+      ],
+      "explodedPosition": [
+        0.02426,
+        0.0,
+        0.08459
+      ],
+      "animationStage": 5,
+      "cameraFocus": {
+        "position": [
+          0.06926,
+          0.025,
+          0.14959
+        ],
+        "target": [
+          0.02426,
+          0.0,
+          0.08459
+        ]
+      }
+    },
+    {
+      "objectName": "Display_Touch_Layer",
+      "category": "Display",
+      "displayName": "Capacitive Touch Digitizer",
+      "description": "High-polling multi-touch sensing layer bonded beneath the OLED substrate.",
+      "parentAssembly": "GRP_01_Display_Assembly",
+      "assembledPosition": [
+        0.0,
+        0.0,
+        0.00342
+      ],
+      "explodedPosition": [
+        0.02205,
+        0.0,
+        0.0769
+      ],
+      "animationStage": 5,
+      "cameraFocus": {
+        "position": [
+          0.06705,
+          0.025,
+          0.1419
+        ],
+        "target": [
+          0.02205,
+          0.0,
+          0.0769
+        ]
+      }
+    },
+    {
+      "objectName": "Display_Support_Structure",
+      "category": "Display",
+      "displayName": "Display Thermal Graphite Backing",
+      "description": "Heat-dissipating graphite and copper laminate supporting the OLED panel.",
+      "parentAssembly": "GRP_01_Display_Assembly",
+      "assembledPosition": [
+        0.0,
+        0.0,
+        0.00316
+      ],
+      "explodedPosition": [
+        0.0204,
+        0.0,
+        0.07113
+      ],
+      "animationStage": 5,
+      "cameraFocus": {
+        "position": [
+          0.0654,
+          0.025,
+          0.13613
+        ],
+        "target": [
+          0.0204,
+          0.0,
+          0.07113
+        ]
+      }
+    },
+    {
+      "objectName": "Display_Metal_Frame",
+      "category": "Display",
+      "displayName": "Display Perimeter Steel Frame",
+      "description": "Precision-stamped stainless steel display stiffener and sealing lip.",
+      "parentAssembly": "GRP_01_Display_Assembly",
+      "assembledPosition": [
+        0.0,
+        0.0,
+        0.0029
+      ],
+      "explodedPosition": [
+        0.01819,
+        0.0,
+        0.06344
+      ],
+      "animationStage": 5,
+      "cameraFocus": {
+        "position": [
+          0.06319,
+          0.025,
+          0.12844
+        ],
+        "target": [
+          0.01819,
+          0.0,
+          0.06344
+        ]
+      }
+    },
+    {
+      "objectName": "Rear_Ceramic_Glass",
+      "category": "Exterior",
+      "displayName": "Matte Ceramic Shield Rear Glass",
+      "description": "Textured rear glass panel engineered for wireless power transfer and impact resistance.",
+      "parentAssembly": "GRP_13_Rear_Glass",
+      "assembledPosition": [
+        0.0,
+        0.0,
+        -0.00402
+      ],
+      "explodedPosition": [
+        -0.03281,
+        0.0,
+        -0.11441
+      ],
+      "animationStage": 2,
+      "cameraFocus": {
+        "position": [
+          -0.07781,
+          0.025,
+          -0.17941
+        ],
+        "target": [
+          -0.03281,
+          0.0,
+          -0.11441
+        ]
+      }
+    },
+    {
+      "objectName": "Rear_Camera_Plateau",
+      "category": "Camera System",
+      "displayName": "Pro Camera Plateau Housing",
+      "description": "Machined aluminum-titanium camera island housing the triple 48MP optical array.",
+      "parentAssembly": "GRP_02_Camera_Assemblies",
+      "assembledPosition": [
+        0.0,
+        0.0503,
+        -0.0045
+      ],
+      "explodedPosition": [
+        -0.01723,
+        0.0603,
+        -0.06008
+      ],
+      "animationStage": 3,
+      "cameraFocus": {
+        "position": [
+          -0.06223,
+          0.0853,
+          -0.12508
+        ],
+        "target": [
+          -0.01723,
+          0.0603,
+          -0.06008
+        ]
+      }
+    },
+    {
+      "objectName": "Camera_Main_Fusion_48MP_Outer_Ring",
+      "category": "Camera System",
+      "displayName": "48MP Fusion Main Camera (Variable Aperture)",
+      "description": "24mm main camera featuring a conceptual 6-blade variable aperture iris (f/1.48 - f/4.0) and sensor-shift OIS.",
+      "parentAssembly": "GRP_02_Camera_Assemblies",
+      "assembledPosition": [
+        0.0195,
+        0.0598,
+        -0.0059
+      ],
+      "explodedPosition": [
+        0.00121,
+        0.072,
+        -0.08284
+      ],
+      "animationStage": 3,
+      "cameraFocus": {
+        "position": [
+          0.04621,
+          0.097,
+          -0.14784
+        ],
+        "target": [
+          0.00121,
+          0.072,
+          -0.08284
+        ]
+      }
+    },
+    {
+      "objectName": "Camera_Ultrawide_48MP_Outer_Ring",
+      "category": "Camera System",
+      "displayName": "48MP Ultra Wide Camera",
+      "description": "13mm 120-degree field-of-view ultra-wide optical assembly with macro focus.",
+      "parentAssembly": "GRP_02_Camera_Assemblies",
+      "assembledPosition": [
+        0.0195,
+        0.0408,
+        -0.0059
+      ],
+      "explodedPosition": [
+        0.00287,
+        0.048,
+        -0.07708
+      ],
+      "animationStage": 3,
+      "cameraFocus": {
+        "position": [
+          0.04787,
+          0.073,
+          -0.14208
+        ],
+        "target": [
+          0.00287,
+          0.048,
+          -0.07708
+        ]
+      }
+    },
+    {
+      "objectName": "Camera_Telephoto_48MP_Outer_Ring",
+      "category": "Camera System",
+      "displayName": "48MP 4x Periscope Telephoto Camera",
+      "description": "100mm folded-optics periscope telephoto module with 3D sensor-shift stabilization.",
+      "parentAssembly": "GRP_02_Camera_Assemblies",
+      "assembledPosition": [
+        0.0025,
+        0.0503,
+        -0.0059
+      ],
+      "explodedPosition": [
+        -0.01911,
+        0.06,
+        -0.0739
+      ],
+      "animationStage": 3,
+      "cameraFocus": {
+        "position": [
+          -0.06411,
+          0.085,
+          -0.1389
+        ],
+        "target": [
+          -0.01911,
+          0.06,
+          -0.0739
+        ]
+      }
+    },
+    {
+      "objectName": "Sensor_LiDAR_Scanner",
+      "category": "Camera System",
+      "displayName": "3D ToF LiDAR Scanner",
+      "description": "Time-of-flight depth scanner for low-light autofocus and spatial mapping.",
+      "parentAssembly": "GRP_02_Camera_Assemblies",
+      "assembledPosition": [
+        -0.0205,
+        0.0391,
+        -0.00565
+      ],
+      "explodedPosition": [
+        -0.03725,
+        0.0491,
+        -0.05553
+      ],
+      "animationStage": 3,
+      "cameraFocus": {
+        "position": [
+          -0.08225,
+          0.0741,
+          -0.12053
+        ],
+        "target": [
+          -0.03725,
+          0.0491,
+          -0.05553
+        ]
+      }
+    },
+    {
+      "objectName": "Front_Camera_18MP_Module",
+      "category": "Front Biometrics",
+      "displayName": "18MP Multi-Aspect Front Camera",
+      "description": "Front-facing autofocus camera module aligned beneath the Dynamic Island.",
+      "parentAssembly": "GRP_03_Front_Camera_FaceID",
+      "assembledPosition": [
+        0.004,
+        0.0645,
+        0.0012
+      ],
+      "explodedPosition": [
+        0.01024,
+        0.0765,
+        0.0212
+      ],
+      "animationStage": 11,
+      "cameraFocus": {
+        "position": [
+          0.05524,
+          0.1015,
+          0.0862
+        ],
+        "target": [
+          0.01024,
+          0.0765,
+          0.0212
+        ]
+      }
+    },
+    {
+      "objectName": "FaceID_IR_Projector",
+      "category": "Front Biometrics",
+      "displayName": "Under-Display Face ID IR Assembly",
+      "description": "Conceptual under-display infrared dot projector and flood illuminator module.",
+      "parentAssembly": "GRP_03_Front_Camera_FaceID",
+      "assembledPosition": [
+        -0.0085,
+        0.0645,
+        0.0012
+      ],
+      "explodedPosition": [
+        -0.00178,
+        0.0765,
+        0.02464
+      ],
+      "animationStage": 11,
+      "cameraFocus": {
+        "position": [
+          -0.04678,
+          0.1015,
+          0.08964
+        ],
+        "target": [
+          -0.00178,
+          0.0765,
+          0.02464
+        ]
+      }
+    },
+    {
+      "objectName": "Wireless_Charging_Coil",
+      "category": "Wireless Power",
+      "displayName": "Copper Wireless Charging Coil",
+      "description": "Multi-turn precision copper winding for high-efficiency magnetic wireless charging.",
+      "parentAssembly": "GRP_07_Wireless_Charging",
+      "assembledPosition": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "explodedPosition": [
+        -0.0226,
+        0.0,
+        -0.07882
+      ],
+      "animationStage": 4,
+      "cameraFocus": {
+        "position": [
+          -0.0676,
+          0.025,
+          -0.14382
+        ],
+        "target": [
+          -0.0226,
+          0.0,
+          -0.07882
+        ]
+      }
+    },
+    {
+      "objectName": "MagSafe_Magnet_1",
+      "category": "Wireless Power",
+      "displayName": "Magnetic Alignment Array",
+      "description": "Segmented neodymium magnet ring for snap-on accessory and charger alignment.",
+      "parentAssembly": "GRP_07_Wireless_Charging",
+      "assembledPosition": [
+        0.0255,
+        -0.006,
+        -0.00315
+      ],
+      "explodedPosition": [
+        0.00104,
+        -0.006,
+        -0.08888
+      ],
+      "animationStage": 4,
+      "cameraFocus": {
+        "position": [
+          0.04604,
+          0.019,
+          -0.15388
+        ],
+        "target": [
+          0.00104,
+          -0.006,
+          -0.08888
+        ]
+      }
+    },
+    {
+      "objectName": "Battery_Cell_Body",
+      "category": "Power",
+      "displayName": "Lithium-Ion Polymer Battery",
+      "description": "High-density ~4,288 mAh class pouch cell with dual pull-tab adhesive and multi-layer flex.",
+      "parentAssembly": "GRP_06_Battery_Assembly",
+      "assembledPosition": [
+        -0.007,
+        -0.014,
+        -0.0005
+      ],
+      "explodedPosition": [
+        -0.03052,
+        -0.014,
+        -0.02298
+      ],
+      "animationStage": 6,
+      "cameraFocus": {
+        "position": [
+          -0.07552,
+          0.011,
+          -0.08798
+        ],
+        "target": [
+          -0.03052,
+          -0.014,
+          -0.02298
+        ]
+      }
+    },
+    {
+      "objectName": "Battery_Metal_Plate",
+      "category": "Power",
+      "displayName": "Battery Protective Steel Plate",
+      "description": "Rigid metallic shield protecting the lithium-ion cell from mechanical puncture.",
+      "parentAssembly": "GRP_06_Battery_Assembly",
+      "assembledPosition": [
+        -0.007,
+        -0.014,
+        -0.00245
+      ],
+      "explodedPosition": [
+        -0.03313,
+        -0.014,
+        -0.03211
+      ],
+      "animationStage": 6,
+      "cameraFocus": {
+        "position": [
+          -0.07813,
+          0.011,
+          -0.09711
+        ],
+        "target": [
+          -0.03313,
+          -0.014,
+          -0.03211
+        ]
+      }
+    },
+    {
+      "objectName": "MLB_Main_PCB",
+      "category": "Logic Board",
+      "displayName": "Multi-Layer Main Logic Board",
+      "description": "High-density interconnect PCB housing power management, RF, storage, and memory.",
+      "parentAssembly": "GRP_04_Main_Logic_Board",
+      "assembledPosition": [
+        0.0215,
+        0.01,
+        -0.0005
+      ],
+      "explodedPosition": [
+        0.03396,
+        0.01,
+        -0.03939
+      ],
+      "animationStage": 7,
+      "cameraFocus": {
+        "position": [
+          0.07896,
+          0.035,
+          -0.10439
+        ],
+        "target": [
+          0.03396,
+          0.01,
+          -0.03939
+        ]
+      }
+    },
+    {
+      "objectName": "MLB_LPDDR5X_Memory",
+      "category": "Logic Board",
+      "displayName": "12GB LPDDR5X Unified Memory",
+      "description": "Side-by-side low-power DRAM package positioned adjacent to the A20 Pro for thermal efficiency.",
+      "parentAssembly": "GRP_04_Main_Logic_Board",
+      "assembledPosition": [
+        0.0215,
+        0.0095,
+        -0.00145
+      ],
+      "explodedPosition": [
+        0.0337,
+        0.0095,
+        -0.0403
+      ],
+      "animationStage": 7,
+      "cameraFocus": {
+        "position": [
+          0.0787,
+          0.0345,
+          -0.1053
+        ],
+        "target": [
+          0.0337,
+          0.0095,
+          -0.0403
+        ]
+      }
+    },
+    {
+      "objectName": "MLB_Cellular_Modem",
+      "category": "Logic Board",
+      "displayName": "5G Cellular Modem & RF Front-End",
+      "description": "Multi-band baseband modem and RF transceiver module with EMI shielding.",
+      "parentAssembly": "GRP_04_Main_Logic_Board",
+      "assembledPosition": [
+        0.0215,
+        -0.014,
+        -0.00145
+      ],
+      "explodedPosition": [
+        0.0337,
+        -0.014,
+        -0.0403
+      ],
+      "animationStage": 7,
+      "cameraFocus": {
+        "position": [
+          0.0787,
+          0.011,
+          -0.1053
+        ],
+        "target": [
+          0.0337,
+          -0.014,
+          -0.0403
+        ]
+      }
+    },
+    {
+      "objectName": "A20_Pro_Substrate",
+      "category": "Processor",
+      "displayName": "A20 Pro System-on-Chip (Conceptual)",
+      "description": "2nm-class SoC package featuring 6-core CPU, 7-core ray-tracing GPU, and dual 16-core Neural Engine.",
+      "parentAssembly": "GRP_05_Processor_A20_Pro",
+      "assembledPosition": [
+        0.0215,
+        0.0225,
+        -0.00175
+      ],
+      "explodedPosition": [
+        0.03551,
+        0.0225,
+        -0.07026
+      ],
+      "animationStage": 9,
+      "cameraFocus": {
+        "position": [
+          0.08051,
+          0.0475,
+          -0.13526
+        ],
+        "target": [
+          0.03551,
+          0.0225,
+          -0.07026
+        ]
+      }
+    },
+    {
+      "objectName": "A20_Pro_Silicon_Die",
+      "category": "Processor",
+      "displayName": "A20 Pro Exposed Silicon Die",
+      "description": "Conceptual silicon die visualization \u2014 illustrative representation, not an official die micrograph.",
+      "parentAssembly": "GRP_05_Processor_A20_Pro",
+      "assembledPosition": [
+        0.0215,
+        0.0225,
+        -0.00221
+      ],
+      "explodedPosition": [
+        0.03538,
+        0.0225,
+        -0.0707
+      ],
+      "animationStage": 10,
+      "cameraFocus": {
+        "position": [
+          0.08038,
+          0.0475,
+          -0.1357
+        ],
+        "target": [
+          0.03538,
+          0.0225,
+          -0.0707
+        ]
+      }
+    },
+    {
+      "objectName": "Thermal_Vapor_Chamber",
+      "category": "Thermal",
+      "displayName": "Copper Vapor Chamber",
+      "description": "Large-area phase-change vapor chamber spreading SoC heat across the mid-frame.",
+      "parentAssembly": "GRP_08_Thermal_Management",
+      "assembledPosition": [
+        0.006,
+        0.008,
+        0.00085
+      ],
+      "explodedPosition": [
+        0.01372,
+        0.008,
+        0.02608
+      ],
+      "animationStage": 8,
+      "cameraFocus": {
+        "position": [
+          0.05872,
+          0.033,
+          0.09108
+        ],
+        "target": [
+          0.01372,
+          0.008,
+          0.02608
+        ]
+      }
+    },
+    {
+      "objectName": "Thermal_Graphite_Sheet",
+      "category": "Thermal",
+      "displayName": "Multi-Layer Graphite Heat Spreader",
+      "description": "Anisotropic pyrolytic graphite sheet bridging the vapor chamber and display backing.",
+      "parentAssembly": "GRP_08_Thermal_Management",
+      "assembledPosition": [
+        0.002,
+        -0.004,
+        0.00125
+      ],
+      "explodedPosition": [
+        0.01185,
+        -0.004,
+        0.03405
+      ],
+      "animationStage": 8,
+      "cameraFocus": {
+        "position": [
+          0.05685,
+          0.021,
+          0.09905
+        ],
+        "target": [
+          0.01185,
+          -0.004,
+          0.03405
+        ]
+      }
+    },
+    {
+      "objectName": "Speaker_Top_Earpiece",
+      "category": "Audio",
+      "displayName": "Top Earpiece Speaker",
+      "description": "Upper stereo acoustic transducer and receiver grille assembly.",
+      "parentAssembly": "GRP_09_Audio_Components",
+      "assembledPosition": [
+        0.0,
+        0.0705,
+        0.0004
+      ],
+      "explodedPosition": [
+        0.00452,
+        0.0605,
+        0.01576
+      ],
+      "animationStage": 11,
+      "cameraFocus": {
+        "position": [
+          0.04952,
+          0.0855,
+          0.08076
+        ],
+        "target": [
+          0.00452,
+          0.0605,
+          0.01576
+        ]
+      }
+    },
+    {
+      "objectName": "Speaker_Bottom_Module",
+      "category": "Audio",
+      "displayName": "Bottom Stereo Speaker Box",
+      "description": "Acoustic chamber loudspeaker with waterproof mesh membrane.",
+      "parentAssembly": "GRP_09_Audio_Components",
+      "assembledPosition": [
+        0.0165,
+        -0.0635,
+        -0.0003
+      ],
+      "explodedPosition": [
+        0.02019,
+        -0.0735,
+        0.01054
+      ],
+      "animationStage": 11,
+      "cameraFocus": {
+        "position": [
+          0.06519,
+          -0.0485,
+          0.07554
+        ],
+        "target": [
+          0.02019,
+          -0.0735,
+          0.01054
+        ]
+      }
+    },
+    {
+      "objectName": "Taptic_Engine_Housing",
+      "category": "Haptics",
+      "displayName": "Taptic Engine Linear Actuator",
+      "description": "Electromagnetic linear resonant actuator delivering crisp haptic feedback.",
+      "parentAssembly": "GRP_10_Haptic_Engine",
+      "assembledPosition": [
+        -0.0165,
+        -0.063,
+        -0.0003
+      ],
+      "explodedPosition": [
+        -0.03422,
+        -0.081,
+        -0.00506
+      ],
+      "animationStage": 11,
+      "cameraFocus": {
+        "position": [
+          -0.07922,
+          -0.056,
+          -0.07006
+        ],
+        "target": [
+          -0.03422,
+          -0.081,
+          -0.00506
+        ]
+      }
+    },
+    {
+      "objectName": "USBC_Port_Assembly",
+      "category": "Connectivity",
+      "displayName": "USB-C Port & Dock Flex",
+      "description": "Reinforced USB-C receptacle, gold contact tongue, and bottom interconnect flex.",
+      "parentAssembly": "GRP_11_USBC_Connectivity",
+      "assembledPosition": [
+        0.0,
+        -0.0685,
+        -0.0003
+      ],
+      "explodedPosition": [
+        -0.00174,
+        -0.0925,
+        -0.00606
+      ],
+      "animationStage": 11,
+      "cameraFocus": {
+        "position": [
+          -0.04674,
+          -0.0675,
+          -0.07106
+        ],
+        "target": [
+          -0.00174,
+          -0.0925,
+          -0.00606
+        ]
+      }
+    },
+    {
+      "objectName": "Chassis_Aluminum_Frame",
+      "category": "Structure",
+      "displayName": "Aluminum Unibody Structural Frame",
+      "description": "CNC-machined dark graphite titanium-inspired unibody enclosure (150.0 x 71.9 x 8.75 mm).",
+      "parentAssembly": "GRP_12_Structural_Frame",
+      "assembledPosition": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "explodedPosition": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "animationStage": 1,
+      "cameraFocus": {
+        "position": [
+          0.045,
+          0.025,
+          0.065
+        ],
+        "target": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    {
+      "objectName": "Fasteners_Micro_Screws",
+      "category": "Fasteners",
+      "displayName": "Precision Micro-Fasteners",
+      "description": "12 miniature tri-point and pentalobe retaining screws securing internal brackets.",
+      "parentAssembly": "GRP_14_Fasteners",
+      "assembledPosition": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "explodedPosition": [
+        -0.01158,
+        0.0,
+        -0.04037
+      ],
+      "animationStage": 11,
+      "cameraFocus": {
+        "position": [
+          -0.05658,
+          0.025,
+          -0.10537
+        ],
+        "target": [
+          -0.01158,
+          0.0,
+          -0.04037
+        ]
+      }
+    }
+  ],
+  "totalComponents": 30
+}

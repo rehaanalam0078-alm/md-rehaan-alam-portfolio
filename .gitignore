@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+.vercel/
+coverage/
+.next/
+.turbo/
+.cache/
+.parcel-cache/
+*.log
+.DS_Store
+Thumbs.db
+*.blend1
+*.blend@
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

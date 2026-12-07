@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md Rehaan Alam — Android Developer &amp; Software Engineer</title>
+  <link rel="icon" href="data:," />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'cream-primary': '#F4F1E8',
+            'cream-secondary': '#EAE7DC',
+            'ink-primary': '#242424',
+            'ink-secondary': '#73716A',
+            'olive-accent': '#777D60',
+            'charcoal-section': '#242720',
+            'hairline-border': '#D9D5C9',
+            'light-primary': '#242424',
+            'light-on-primary': '#F4F1E8',
+            'light-primary-container': '#EAE7DC',
+            'light-on-primary-container': '#242424',
+            'light-secondary': '#444930',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#E0E6C3',
+            'light-on-secondary-container': '#191E08',
+            'light-tertiary': '#777D60',
+            'light-on-tertiary': '#0D0D0D',
+            'light-surface': '#F4F1E8',
+            'light-on-surface': '#242424',
+            'light-surface-container-lowest': '#FEFCF8',
+            'light-surface-container-low': '#EAE7DC',
+            'light-surface-container': '#E2DFD3',
+            'light-surface-container-high': '#D9D5C9',
+            'light-on-surface-variant': '#4A4943',
+            'light-outline': '#73716A',
+            'light-outline-variant': '#D9D5C9',
+            'dark-primary': '#F4F1E8',
+            'dark-on-primary': '#242720',
+            'dark-secondary': '#A8AE8F',
+            'dark-on-secondary': '#191E08',
+            'dark-surface': '#242720',
+            'dark-on-surface': '#F4F1E8',
+            'dark-surface-container-low': '#2C3027',
+            'dark-surface-container': '#34382E',
+            'dark-on-surface-variant': '#C9C6BE',
+            'dark-outline': '#73716A',
+            'dark-outline-variant': '#3D4236',
+          },
+          borderRadius: {
+            'none': '0px',
+            'xs': '2px',
+            'sm': '4px',
+            'DEFAULT': '2px',
+            'md': '6px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'gutter-2xl': '48px',
+            'section-sm': '64px',
+            'section-md': '96px',
+            'section-lg': '128px',
+            'page-margin': '48px',
+          },
+          fontFamily: {
+            'display': ['"Space Grotesk"', 'sans-serif'],
+            'headline': ['"Space Grotesk"', 'sans-serif'],
+            'title': ['"Manrope"', 'sans-serif'],
+            'body': ['"Manrope"', 'sans-serif'],
+            'label': ['"Manrope"', 'sans-serif'],
+            'mono': ['"Source Code Pro"', 'monospace'],
+          },
+          fontSize: {
+            'display-xl': ['88px', { lineHeight: '86px', letterSpacing: '-3px', fontWeight: '700' }],
+            'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '700' }],
+            'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-1.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.75px', fontWeight: '700' }],
+            'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '700' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+            'headline-md-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+            'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '180ms',
+            'surface-enter': '450ms',
+            'preview-hover': '300ms',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet" />
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html, body {
+      overflow-x: clip;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Compact Floating / Lightweight Navigation (100% opaque cream so scrolled text never bleeds through) -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-page-margin h-16 flex items-center justify-between gap-4">
+        <a href="#home" class="font-headline text-title-md uppercase tracking-tight text-light-on-surface hover:text-light-tertiary transition-colors duration-state-change">
+          <span>MD / REHAAN ALAM</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7">
+          <a href="#home" class="font-label text-label-lg uppercase text-light-on-surface hover:text-light-tertiary transition-colors duration-state-change">Home</a>
+          <a href="#about" class="font-label text-label-lg uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">About</a>
+          <a href="#work" class="font-label text-label-lg uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Work</a>
+          <a href="#experience" class="font-label text-label-lg uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Experience</a>
+          <a href="#contact" class="font-label text-label-lg uppercase text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="hidden lg:flex items-center gap-4">
+          <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest">
+            <span class="w-2 h-2 rounded-full bg-olive-accent" aria-hidden="true"></span>
+            <span class="font-label text-label-lg uppercase text-light-secondary">Available</span>
+          </div>
+
+          <a href="https://github.com/rehaanalam0078-alm" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="w-9 h-9 inline-flex items-center justify-center rounded-xs border border-light-outline-variant text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+          </a>
+
+          <a href="#contact" aria-label="Contact Md Rehaan Alam" class="w-9 h-9 inline-flex items-center justify-center rounded-xs border border-light-outline-variant text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+          </a>
+
+          <a href="/Md_Rehaan_Alam_Resume.pdf" download="Md_Rehaan_Alam_Resume.pdf" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xs bg-light-primary text-light-on-primary font-label text-label-lg uppercase hover:bg-light-secondary transition-colors duration-state-change">
+            <span>Resume</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span>
+          </a>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden w-10 h-10 inline-flex items-center justify-center rounded-xs border border-light-outline-variant bg-light-surface text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-6 py-5">
+        <div class="flex flex-col gap-3">
+          <a href="#home" class="font-label text-label-lg uppercase text-light-on-surface py-1">Home</a>
+          <a href="#about" class="font-label text-label-lg uppercase text-light-on-surface-variant py-1">About</a>
+          <a href="#work" class="font-label text-label-lg uppercase text-light-on-surface-variant py-1">Work</a>
+          <a href="#experience" class="font-label text-label-lg uppercase text-light-on-surface-variant py-1">Experience</a>
+          <a href="#contact" class="font-label text-label-lg uppercase text-light-on-surface-variant py-1">Contact</a>
+          <a href="/Md_Rehaan_Alam_Resume.pdf" download="Md_Rehaan_Alam_Resume.pdf" class="font-label text-label-lg uppercase text-light-secondary py-1">Download Resume</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 pt-16">
+
+      <!-- HERO SECTION: Strict 2-Column Composition (Left: Portfolio Content | Right: Sticky 3D Experience) -->
+      <section id="home" class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-page-margin">
+        <div id="hero-sequence" class="relative lg:min-h-[240vh] grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] gap-8 lg:gap-10 items-stretch">
+
+          <!-- Left Column: Hero Intro View + Sticky Component Detail Replacement Slot -->
+          <div id="hero-left-col" class="lg:col-start-1 lg:row-start-1 min-w-0 relative pt-8 pb-10 lg:pt-14 lg:pb-20">
+            <!-- View A: Portfolio Introduction (fades out when a 3D component is selected) -->
+            <div id="hero-intro-view" class="flex flex-col gap-5 transition-all duration-300 ease-out origin-left">
+              <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-xs border border-light-outline-variant bg-light-surface-container-low">
+                <span class="w-2 h-2 rounded-full bg-olive-accent" aria-hidden="true"></span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">SYS // PORTFOLIO 2026</span>
+              </div>
+
+              <h1 class="sr-only">Md Rehaan Alam</h1>
+              <div id="hero-name-3d" class="relative w-full aspect-[3.05/1] max-w-[600px] min-h-[112px] select-none" aria-hidden="true">
+                <span id="hero-name-fallback" class="hidden font-display text-[clamp(2.25rem,5vw,5.25rem)] leading-[0.98] tracking-[-0.03em] font-bold text-light-on-surface text-balance">
+                  Md Rehaan Alam
+                </span>
+              </div>
+
+              <p class="font-label text-label-lg uppercase text-light-secondary">
+                Android Developer · Software Engineer · AI / ML Enthusiast
+              </p>
+
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                I build intelligent applications and thoughtful digital experiences, combining Android engineering, AI and creative technology.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#work" class="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3.5 rounded-xs font-label text-label-lg uppercase hover:bg-light-secondary transition-colors duration-state-change">
+                  <span>Explore My Work</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_downward</span>
+                </a>
+
+                <a href="/Md_Rehaan_Alam_Resume.pdf" download="Md_Rehaan_Alam_Resume.pdf" class="inline-flex items-center justify-center gap-2 bg-transparent text-light-on-surface border border-light-outline-variant px-6 py-3.5 rounded-xs font-label text-label-lg uppercase hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span>Download Resume</span>
+                </a>
+              </div>
+
+              <div class="pt-4 border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <p class="font-body text-body-sm text-light-on-surface-variant">
+                  Based in New Delhi, India. Electronics &amp; Communication Engineering.
+                </p>
+              </div>
+            </div>
+
+            <!-- View B: Component Inspection Detail (replaces intro in left column; sticky while scrolled) -->
+            <div id="component-detail-slot" class="lg:sticky lg:top-24 pointer-events-none">
+              <aside id="component-info-panel" aria-label="3D Component Inspector" class="hidden opacity-0 scale-[0.94] translate-y-3 transition-all duration-300 ease-out w-full max-w-[440px] p-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-xs shadow-sm flex flex-col gap-3.5">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="flex flex-col gap-1 min-w-0">
+                    <span id="comp-category" class="font-label text-label-lg uppercase text-light-tertiary">Component Category</span>
+                    <h2 id="comp-name" class="font-headline text-headline-sm text-light-on-surface leading-tight break-words">Component Name</h2>
+                  </div>
+                  <button id="comp-close-btn" type="button" class="shrink-0 px-3 py-1.5 rounded-xs border border-light-outline-variant font-label text-[11px] tracking-wider uppercase text-light-on-surface hover:border-light-primary transition-colors">
+                    Close
+                  </button>
+                </div>
+                <p id="comp-desc" class="font-body text-body-md text-light-on-surface-variant leading-relaxed break-words">
+                  Short description of the selected internal smartphone component.
+                </p>
+                <div id="comp-specs" class="pt-3 border-t border-light-outline-variant font-mono text-mono-sm leading-relaxed text-light-on-surface break-words">
+                  Technical specifications
+                </div>
+              </aside>
+            </div>
+          </div>
+
+          <!-- Right Column: Dedicated Sticky 3D Experience (Viewport + Animation Controls) -->
+          <div id="phone-experience-col" class="lg:col-start-2 lg:row-start-1 min-w-0 lg:sticky lg:top-16 lg:h-[calc(100vh-4rem)] flex flex-col justify-between gap-3 py-4 lg:py-6">
+            <div class="flex-1 min-h-0 flex items-center justify-center">
+              <div id="phone-3d-viewport" data-3d-mount="blender-smartphone" aria-label="Interactive 3D smartphone hardware teardown" class="w-full h-[440px] sm:h-[500px] lg:h-full min-h-[380px] min-w-0 bg-transparent"></div>
+            </div>
+
+            <!-- Dedicated In-Flow Animation Controls Bar (Strictly inside right column) -->
+            <div id="teardown-status" class="shrink-0 w-full flex flex-wrap items-center justify-between gap-3 px-3.5 py-2 rounded-xs bg-light-surface-container-low/80 border border-light-outline-variant opacity-85 transition-opacity duration-state-change">
+              <div class="flex items-center gap-3 min-w-0">
+                <span id="teardown-stage" class="font-mono text-[11px] text-light-on-surface truncate">00 // STANDBY · LIVE DISPLAY</span>
+                <span id="teardown-pct" class="font-mono text-[11px] text-light-tertiary tabular-nums shrink-0">0%</span>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <span class="font-body text-[11px] text-light-on-surface-variant hidden sm:inline">Scroll to disassemble · Click part</span>
+                <button id="reassemble-btn" type="button" class="px-2.5 py-0.5 rounded-xs border border-light-outline-variant bg-light-surface font-mono text-[11px] text-light-on-surface hover:border-light-primary transition-colors">
+                  Reset
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 01 — SELECTED WORK -->
+      <section id="work" class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-page-margin py-section-sm lg:py-section-md">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-light-outline-variant">
+          <div class="flex flex-col gap-3">
+            <span class="font-label text-label-lg uppercase text-light-secondary">01 — Selected Work</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              Selected projects. Built with purpose.
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            Production Android applications, AI-powered fitness &amp; vision systems, and web operations consoles.
+          </p>
+        </div>
+
+        <!-- FEATURED PROJECT 01 — FITAI -->
+        <article class="py-12 lg:py-16 border-b border-light-outline-variant flex flex-col gap-10 group">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <div class="flex items-center gap-3">
+                <span class="font-mono text-mono-sm text-light-on-surface">01 / MAIN FEATURED</span>
+                <span class="w-5 h-px bg-light-outline-variant" aria-hidden="true"></span>
+                <span class="font-label text-label-lg uppercase text-light-secondary">AI Fitness / Android Development</span>
+              </div>
+
+              <h3 class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface">
+                FitAI
+              </h3>
+
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                An AI-powered fitness companion designed to make personal training, daily routines and fitness management more intelligent and personalised.
+              </p>
+
+              <ul class="flex flex-col gap-2 pt-2 border-t border-light-outline-variant">
+                <li class="font-body text-body-sm text-light-on-surface-variant">AI-assisted daily routine generation &amp; personalised workout generation</li>
+                <li class="font-body text-body-sm text-light-on-surface-variant">Physiological and nutrition-target calculations</li>
+                <li class="font-body text-body-sm text-light-on-surface-variant">Health Connect &amp; ML Kit Pose Detection integrations</li>
+              </ul>
+
+              <p class="font-mono text-mono-sm text-light-on-surface pt-2">
+                Kotlin · Jetpack Compose · Firebase · Node.js · Express.js · Gemini AI · Health Connect · ML Kit Pose Detection
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-3">
+                <a href="https://github.com/rehaanalam0078-alm/FIT-AI" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-xs bg-light-primary text-light-on-primary font-label text-label-lg uppercase hover:bg-light-secondary transition-colors duration-state-change">
+                  <span>View Project</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>
+                </a>
+                <a href="https://github.com/rehaanalam0078-alm/FIT-AI" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-xs border border-light-outline-variant bg-transparent text-light-on-surface font-label text-label-lg uppercase hover:border-light-primary transition-colors duration-state-change">
+                  <span>Source Code</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">code</span>
+                </a>
+                <button type="button" data-appetize-launch="fitai" class="inline-flex items-center gap-2 px-6 py-3 rounded-xs border border-light-primary bg-light-surface-container-low text-light-primary font-label text-label-lg uppercase hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">smartphone</span>
+                  <span>Live Android Demo</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <div class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-xs p-6 lg:p-8 flex flex-col justify-between gap-6 transition-transform duration-preview-hover group-hover:-translate-y-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-lg uppercase text-light-on-surface-variant">FitAI Application Screens</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">Android UI</span>
+                </div>
+                <div class="grid grid-cols-3 gap-4">
+                  <div class="flex flex-col gap-2">
+                    <div class="aspect-[9/20] overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-xs">
+                      <img src="/images/stitch_asset_1.png" alt="FitAI home dashboard with daily goal ring and body biometrics" class="w-full h-full object-cover object-top" loading="lazy" />
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Dashboard</span>
+                  </div>
+                  <div class="flex flex-col gap-2">
+                    <div class="aspect-[9/20] overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-xs">
+                      <img src="/images/stitch_asset_2.png" alt="FitAI full body foundation circuit workout routine" class="w-full h-full object-cover object-top" loading="lazy" />
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Daily Routine</span>
+                  </div>
+                  <div class="flex flex-col gap-2">
+                    <div class="aspect-[9/20] overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-xs">
+                      <img src="/images/stitch_asset_3.png" alt="FitAI Coach conversational assistant synced with biometrics" class="w-full h-full object-cover object-top" loading="lazy" />
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">FitAI Coach</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- FEATURED PROJECTS 02 & 03 — MY WALLPAPER & DOODLE ARENA -->
+        <div class="py-12 lg:py-16 border-b border-light-outline-variant grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+          <article class="flex flex-col justify-between gap-6 group">
+            <div class="flex flex-col gap-5">
+              <div class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-xs p-6 flex flex-col justify-between gap-5 transition-transform duration-preview-hover group-hover:-translate-y-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">02 // ANDROID</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">Cloudinary</span>
+                </div>
+                <div class="flex items-center justify-center gap-6">
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="w-32 aspect-[9/20] overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-xs">
+                      <img src="/images/stitch_asset_4.png" alt="My Wallpaper Discover Wallpapers home screen" class="w-full h-full object-cover object-top" loading="lazy" />
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Discover</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="w-32 aspect-[9/20] overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-xs">
+                      <img src="/images/stitch_asset_5.png" alt="My Wallpaper detail and Set as Wallpaper screen" class="w-full h-full object-cover object-top" loading="lazy" />
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Preview</span>
+                  </div>
+                </div>
+              </div>
+
+              <span class="font-label text-label-lg uppercase text-light-secondary">02 · Android Development</span>
+              <h3 class="font-headline text-headline-md-mobile lg:text-headline-md text-light-on-surface">My Wallpaper</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                An Android wallpaper application featuring categorised wallpapers, authentication and cloud-based content management.
+              </p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant">Kotlin · Firebase · Firestore · Cloudinary</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="https://github.com/rehaanalam0078-alm/My_Wallpaper" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xs border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg uppercase text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+                <span>Source Code</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+              </a>
+              <button type="button" data-appetize-launch="mywallpaper" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xs border border-light-primary bg-light-surface-container-low font-label text-label-lg uppercase text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">smartphone</span>
+                <span>Live Android Demo</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between gap-6 group">
+            <div class="flex flex-col gap-5">
+              <div class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-xs p-6 flex flex-col justify-between gap-4 transition-transform duration-preview-hover group-hover:-translate-y-1">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">03 // MULTIPLAYER</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">Socket.IO</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="flex flex-col gap-1.5">
+                    <div class="aspect-video overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-xs">
+                      <img src="/images/stitch_asset_6.png" alt="Doodle Arena lobby and Battle Persona matchmaking" class="w-full h-full object-cover object-top" loading="lazy" />
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Lobby &amp; Matchmaking</span>
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <div class="aspect-video overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-xs">
+                      <img src="/images/stitch_asset_7.png" alt="Doodle Arena Global Doodler Leaderboard" class="w-full h-full object-cover object-top" loading="lazy" />
+                    </div>
+                    <span class="font-mono text-mono-sm text-light-on-surface-variant">Global Leaderboard</span>
+                  </div>
+                </div>
+              </div>
+
+              <span class="font-label text-label-lg uppercase text-light-secondary">03 · Real-Time Multiplayer / Full-Stack Web</span>
+              <h3 class="font-headline text-headline-md-mobile lg:text-headline-md text-light-on-surface">Doodle Arena</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                An authoritative, real-time multiplayer drawing-and-guessing party game featuring vector stroke streaming, Levenshtein guess evaluation, competitive ranked matchmaking, and live spectator broadcasting.
+              </p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant">React · TypeScript · Tailwind CSS · Vite · Node.js · Express · Socket.IO</p>
+            </div>
+            <div>
+              <a href="https://github.com/rehaanalam0078-alm/Doddle_Arena" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xs border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg uppercase text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+                <span>Source Code</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- FEATURED PROJECTS 04, 05, 06, 07 -->
+        <div class="pt-12 lg:pt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xs p-7 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-lg uppercase text-light-secondary">04 · Android Development</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">Falah Pro</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                An Islamic companion application providing prayer utilities, Qibla direction, Dua library and daily Dhikr features.
+              </p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant pt-1">Kotlin · Jetpack Compose · MVVM · WorkManager</p>
+            </div>
+            <a href="https://github.com/rehaanalam0078-alm/FalahPro-Rehaan" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg uppercase text-light-on-surface hover:text-light-secondary">
+              <span>Repository</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xs p-7 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-lg uppercase text-light-secondary">05 · AI / Computer Vision</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">FaceSense</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                Real-time on-device facial expression and landmark detection exploring ML Kit vision pipelines.
+              </p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant pt-1">Android · Google ML Kit · CameraX</p>
+            </div>
+            <a href="https://github.com/rehaanalam0078-alm/Face-Detection-Rehaan" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg uppercase text-light-on-surface hover:text-light-secondary">
+              <span>Repository</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xs p-7 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-lg uppercase text-light-secondary">06 · Android Development</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">DRC Delhi</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                An Android application connecting users to the Digital Resources &amp; Training Centre platform, providing access to courses, workshops and notifications.
+              </p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant pt-1">Kotlin · Android · WebView · AndroidX</p>
+            </div>
+            <a href="https://github.com/rehaanalam0078-alm/DRC_Delhi_app" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg uppercase text-light-on-surface hover:text-light-secondary">
+              <span>Repository</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xs p-7 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-lg uppercase text-light-secondary">07 · Web Development</span>
+              <h3 class="font-headline text-headline-sm text-light-on-surface">Urban Bites Admin Console</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                A web-based administration dashboard for managing food products, menus, orders and operational activities.
+              </p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant pt-1">HTML · CSS · JavaScript · Firebase · Firestore</p>
+            </div>
+            <a href="https://github.com/rehaanalam0078-alm/Urban-Bites-Admin-Console" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-1.5 font-label text-label-lg uppercase text-light-on-surface hover:text-light-secondary">
+              <span>Repository</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 02 — OPEN SOURCE & ACTIVITY (Dark Charcoal Contrast Section #242720) -->
+      <section id="open-source" class="bg-dark-surface text-dark-on-surface border-y border-dark-outline-variant">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-page-margin py-section-sm lg:py-section-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+            <div class="lg:col-span-4 flex flex-col justify-between gap-8">
+              <div class="flex flex-col gap-4">
+                <span class="font-label text-label-lg uppercase text-dark-secondary">02 — Open Source &amp; Activity</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface">
+                  Live from GitHub.
+                </h2>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                  Synced with <span class="font-mono text-mono-sm text-dark-on-surface">@rehaanalam0078-alm</span> via the public GitHub REST API with cached revalidation, keeping public engineering repositories up to date automatically.
+                </p>
+              </div>
+
+              <div>
+                <a href="https://github.com/rehaanalam0078-alm" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xs bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase hover:bg-dark-secondary transition-colors duration-state-change">
+                  <span>github.com/rehaanalam0078-alm</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-8">
+              <div id="github-activity-feed" data-github-user="rehaanalam0078-alm" data-exclude-patterns="test,sandbox,playground,temp" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Populated dynamically via githubService.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 — ABOUT -->
+      <section id="about" class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-page-margin py-section-sm lg:py-section-md border-b border-light-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <span class="font-label text-label-lg uppercase text-light-secondary">03 — About</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Engineer by curiosity. Builder by nature.
+            </h2>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-8">
+            <div class="flex flex-col gap-4 max-w-prose">
+              <p class="font-body text-body-lg text-light-on-surface text-pretty">
+                I&#39;m Md Rehaan Alam, an Electronics and Communication Engineering student at Galgotias University (CGPA 7.52) with a strong interest in Android development, artificial intelligence and software engineering.
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                I enjoy transforming ideas into functional digital products, exploring new technologies and building applications that solve practical problems.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6 border-t border-light-outline-variant">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-lg uppercase text-light-on-surface-variant">Education</span>
+                <span class="font-body text-body-md text-light-on-surface">B.Tech Electronics and Communication Engineering · Galgotias University</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-lg uppercase text-light-on-surface-variant">Batch &amp; CGPA</span>
+                <span class="font-body text-body-md text-light-on-surface tabular-nums">2024–2028 · CGPA 7.52</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-lg uppercase text-light-on-surface-variant">Location</span>
+                <span class="font-body text-body-md text-light-on-surface">New Delhi, India</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-lg uppercase text-light-on-surface-variant">Interests</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Android Development · AI · Machine Learning · Software Architecture · Creative Technology</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 — EXPERIENCE -->
+      <section id="experience" class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-page-margin py-section-sm lg:py-section-md border-b border-light-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          <div class="lg:col-span-4 flex flex-col gap-3">
+            <span class="font-label text-label-lg uppercase text-light-secondary">04 — Experience</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Where I&#39;ve worked.</h2>
+          </div>
+
+          <div class="lg:col-span-8">
+            <div class="p-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-xs flex flex-col gap-5">
+              <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+                <h3 class="font-headline text-headline-md-mobile lg:text-headline-md text-light-on-surface">SDE Android Intern</h3>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">March 2026 – August 2026</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="font-title text-title-md text-light-on-surface">AD Technologies</span>
+                <span class="text-light-outline-variant" aria-hidden="true">·</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">New Delhi, India</span>
+              </div>
+              <ul class="flex flex-col gap-2.5 pt-2 border-t border-light-outline-variant max-w-prose">
+                <li class="font-body text-body-md text-light-on-surface-variant">Worked on Android applications using Kotlin, Jetpack Compose, MVVM and Clean Architecture.</li>
+                <li class="font-body text-body-md text-light-on-surface-variant">Integrated authentication, databases, cloud storage, APIs and background processing.</li>
+                <li class="font-body text-body-md text-light-on-surface-variant">Contributed to the development and deployment of production-ready mobile applications, including Falah Pro.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 — TECHNOLOGIES -->
+      <section id="technologies" class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-page-margin py-section-sm lg:py-section-md">
+        <div class="flex flex-col gap-10">
+          <div class="flex flex-col gap-3">
+            <span class="font-label text-label-lg uppercase text-light-secondary">05 — Technologies</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">My development toolkit.</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 border-t border-light-outline-variant pt-8">
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-lg uppercase text-light-secondary">Android</span>
+              <p class="font-body text-body-md text-light-on-surface leading-relaxed">
+                Kotlin · Java · Jetpack Compose · XML · Android Studio
+              </p>
+            </div>
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-lg uppercase text-light-secondary">Backend &amp; Data</span>
+              <p class="font-body text-body-md text-light-on-surface leading-relaxed">
+                Node.js · Express.js · Firebase · Supabase · SQL · MySQL
+              </p>
+            </div>
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-lg uppercase text-light-secondary">AI / ML</span>
+              <p class="font-body text-body-md text-light-on-surface leading-relaxed">
+                Python · Google Gemini · Google ML Kit · Machine Learning · AI Agents
+              </p>
+            </div>
+            <div class="flex flex-col gap-3">
+              <span class="font-label text-label-lg uppercase text-light-secondary">Architecture &amp; Tools</span>
+              <p class="font-body text-body-md text-light-on-surface leading-relaxed">
+                Git · GitHub · MVVM · Clean Architecture · VS Code · IntelliJ IDEA
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 — CONTACT -->
+      <section id="contact" class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-page-margin py-section-md lg:py-section-lg">
+          <div class="max-w-3xl flex flex-col gap-8">
+            <span class="font-label text-label-lg uppercase text-dark-secondary">06 — Contact</span>
+            <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">
+              Let&#39;s build something worth remembering.
+            </h2>
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+              Have an interesting project, collaboration or opportunity? I&#39;d be happy to connect.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="mailto:rehaanalam0078@gmail.com" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xs bg-dark-primary text-dark-on-primary font-label text-label-lg uppercase hover:bg-dark-secondary transition-colors duration-state-change">
+                <span>Send an Email</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+              </a>
+              <a href="https://github.com/rehaanalam0078-alm" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xs border border-dark-outline-variant text-dark-on-surface font-label text-label-lg uppercase hover:border-dark-primary transition-colors duration-state-change">
+                <span>GitHub</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="/Md_Rehaan_Alam_Resume.pdf" download="Md_Rehaan_Alam_Resume.pdf" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xs border border-dark-outline-variant text-dark-on-surface font-label text-label-lg uppercase hover:border-dark-primary transition-colors duration-state-change">
+                <span>Resume PDF</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">download</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Dark Footer -->
+    <footer class="bg-dark-surface text-dark-on-surface border-t border-dark-outline-variant">
+      <div class="max-w-[1440px] mx-auto px-6 md:px-12 lg:px-page-margin py-10 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+        <div class="flex flex-col gap-1">
+          <span class="font-headline text-title-md uppercase text-dark-on-surface">MD REHAAN ALAM</span>
+          <span class="font-body text-body-sm text-dark-on-surface-variant">Android Developer / Software Engineer / AI Enthusiast</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="#home" class="font-label text-label-lg uppercase text-dark-on-surface-variant hover:text-dark-on-surface">Home</a>
+          <a href="#about" class="font-label text-label-lg uppercase text-dark-on-surface-variant hover:text-dark-on-surface">About</a>
+          <a href="#work" class="font-label text-label-lg uppercase text-dark-on-surface-variant hover:text-dark-on-surface">Work</a>
+          <a href="#experience" class="font-label text-label-lg uppercase text-dark-on-surface-variant hover:text-dark-on-surface">Experience</a>
+          <a href="#contact" class="font-label text-label-lg uppercase text-dark-on-surface-variant hover:text-dark-on-surface">Contact</a>
+        </div>
+
+        <div class="flex items-center gap-4 text-dark-on-surface-variant font-mono text-mono-sm tabular-nums">
+          <a href="https://github.com/rehaanalam0078-alm" target="_blank" rel="noopener noreferrer" class="hover:text-dark-on-surface">GitHub</a>
+          <span>·</span>
+          <a href="mailto:rehaanalam0078@gmail.com" class="hover:text-dark-on-surface">Email</a>
+          <span>·</span>
+          <span>© <span id="current-year">2026</span></span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- On-Demand Appetize Cloud Android Emulator Modal -->
+  <div id="appetize-demo-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="appetize-modal-title" aria-hidden="true">
+    <div id="appetize-modal-backdrop" class="fixed inset-0 bg-dark-surface/80 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-2xl bg-light-surface border border-light-outline-variant rounded-xs shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b border-light-outline-variant flex items-center justify-between gap-4 bg-light-surface-container-low">
+        <div class="flex flex-col gap-0.5 min-w-0">
+          <h3 id="appetize-modal-title" class="font-headline text-title-md text-light-on-surface truncate">Interactive Android Demo</h3>
+          <span id="appetize-modal-subtitle" class="font-mono text-mono-sm text-light-on-surface-variant truncate">Pixel 7 · Android 14</span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <a id="appetize-external-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xs border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-sm uppercase text-light-on-surface hover:border-light-primary transition-colors">
+            <span>Open Full</span>
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">open_in_new</span>
+          </a>
+          <button id="appetize-modal-close" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xs bg-light-primary text-light-on-primary font-label text-label-sm uppercase hover:bg-light-secondary transition-colors">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">stop_circle</span>
+            <span>Stop &amp; Close</span>
+          </button>
+        </div>
+      </div>
+      <div id="appetize-frame-host" class="w-full h-[640px] max-h-[78vh] bg-dark-surface flex items-center justify-center"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "clipName": "ExplodedView",
+  "fps": 30,
+  "totalFrames": 360,
+  "durationSeconds": 12.0,
+  "stages": [
+    {"stage": 1,  "progressStart": 0.00, "progressEnd": 0.05, "title": "Idle Assembled Hero", "subtitle": "Phone stands upright with live OLED screen video playing; first scroll pauses video and begins left turn."},
+    {"stage": 2,  "progressStart": 0.05, "progressEnd": 0.15, "title": "30° Left Profile Rotation", "subtitle": "Assembled chassis smoothly rotates 30° left around its vertical axis to showcase frame thickness."},
+    {"stage": 3,  "progressStart": 0.15, "progressEnd": 0.25, "title": "Ceramic Shield Rear Glass", "subtitle": "Matte rear glass and perimeter waterproof adhesive separate from the titanium-inspired frame."},
+    {"stage": 4,  "progressStart": 0.25, "progressEnd": 0.35, "title": "Triple 48MP Camera Array", "subtitle": "Main variable-aperture, Ultra Wide, and 4x Periscope modules separate to reveal optical barrels."},
+    {"stage": 5,  "progressStart": 0.35, "progressEnd": 0.45, "title": "Wireless Charging & Magnet Ring", "subtitle": "Multi-turn copper coil and magnetic alignment array separate cleanly."},
+    {"stage": 6,  "progressStart": 0.45, "progressEnd": 0.55, "title": "Multilayer LTPO OLED Display", "subtitle": "Front glass, live OLED panel, touch digitizer, graphite backing, and steel frame fan out."},
+    {"stage": 7,  "progressStart": 0.55, "progressEnd": 0.65, "title": "Lithium-Ion Battery System", "subtitle": "High-density cell, protective steel plate, and pull-tab adhesives slide outward."},
+    {"stage": 8,  "progressStart": 0.65, "progressEnd": 0.75, "title": "Main Logic Board", "subtitle": "Multi-layer PCB with side-by-side LPDDR5X memory, modem, and RF shielding."},
+    {"stage": 9,  "progressStart": 0.75, "progressEnd": 0.85, "title": "A20 Pro Processor Package", "subtitle": "Conceptual A20 Pro SoC substrate and silicon die move forward toward the camera."},
+    {"stage": 10, "progressStart": 0.85, "progressEnd": 0.90, "title": "Vapor Chamber Thermal System", "subtitle": "Copper vapor chamber and graphite spreader separate to expose the cooling path."},
+    {"stage": 11, "progressStart": 0.90, "progressEnd": 0.95, "title": "Audio, Haptics & Connectivity", "subtitle": "Taptic Engine, stereo speakers, USB-C dock flex, Face ID, and micro-fasteners."},
+    {"stage": 12, "progressStart": 0.95, "progressEnd": 1.00, "title": "Complete Exploded Architecture", "subtitle": "All 14 engineering assemblies suspended in full interactive teardown view."}
+  ]
+}
